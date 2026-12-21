@@ -1,4 +1,4 @@
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { Link } from '@/lib/router';
 import { Compass } from 'lucide-react';
 

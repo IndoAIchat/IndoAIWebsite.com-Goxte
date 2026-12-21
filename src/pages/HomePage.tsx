@@ -14,7 +14,7 @@ import {
   Smartphone,
   ChevronRight,
 } from 'lucide-react';
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { Link } from '@/lib/router';
 import { SITE_DESCRIPTION } from '@/config/site';
 import { AVAILABLE_FEATURES, COMING_SOON_FEATURES } from '@/data/features';

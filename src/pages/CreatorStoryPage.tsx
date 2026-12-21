@@ -1,4 +1,4 @@
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 import { User, Bot, Lightbulb, Compass, Hammer } from 'lucide-react';
 

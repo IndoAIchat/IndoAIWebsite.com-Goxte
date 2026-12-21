@@ -1,8 +1,6 @@
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { PageHero, CardGrid, Card, InlineLink, ComingSoonBadge } from '@/components/ui';
-import { Link } from '@/lib/router';
 import { FEATURES } from '@/data/features';
-import { ChevronRight } from 'lucide-react';
 
 export function FeaturesIndexPage() {
   const available = FEATURES.filter((f) => f.status === 'available');
@@ -60,20 +58,12 @@ export function FeaturesIndexPage() {
             <Card
               key={f.slug}
               icon={<f.icon className="w-6 h-6" />}
-              title={
-                <span className="flex items-center justify-between gap-2 flex-wrap">
-                  {f.title}
-                  <ComingSoonBadge />
-                </span>
-              }
+              title={f.title}
               footer={
-                <Link
-                  to={`/features/${f.slug}`}
-                  className="inline-flex items-center gap-1 text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
-                >
-                  What is planned
-                  <ChevronRight className="w-4 h-4" />
-                </Link>
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <InlineLink to={`/features/${f.slug}`}>What is planned →</InlineLink>
+                  <ComingSoonBadge />
+                </div>
               }
             >
               {f.summary}

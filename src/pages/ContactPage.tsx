@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Send, CheckCircle2, AlertCircle } from 'lucide-react';
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 

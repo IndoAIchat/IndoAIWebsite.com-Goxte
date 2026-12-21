@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 
 const FAQS: { q: string; a: string }[] = [

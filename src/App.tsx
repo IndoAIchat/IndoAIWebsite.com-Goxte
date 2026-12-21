@@ -7,7 +7,7 @@ export default function App() {
   return (
     <ThemeProvider>
       <RouterProvider>
-        <SiteLayout>{getRoute}</SiteLayout>
+        <SiteLayout>{getRoute()}</SiteLayout>
       </RouterProvider>
     </ThemeProvider>
   );

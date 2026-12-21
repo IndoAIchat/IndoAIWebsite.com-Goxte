@@ -1,4 +1,4 @@
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { PageHero, Section, CardGrid, Card, InlineLink } from '@/components/ui';
 import { COMING_SOON_FEATURES } from '@/data/features';
 import { Smartphone, Globe } from 'lucide-react';

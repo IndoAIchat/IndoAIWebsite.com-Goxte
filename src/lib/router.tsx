@@ -9,10 +9,15 @@ import {
 
 interface RouterValue {
   path: string;
+  pathname: string;
   navigate: (to: string) => void;
 }
 
-const RouterContext = createContext<RouterValue>({ path: '/', navigate: () => {} });
+const RouterContext = createContext<RouterValue>({
+  path: '/',
+  pathname: '/',
+  navigate: () => {},
+});
 
 /**
  * Minimal history-based router. The site is small and Netlify serves the
@@ -33,7 +38,11 @@ export function RouterProvider({ children }: { children: ReactNode }) {
     setPath(to);
   }, []);
 
-  return <RouterContext.Provider value={{ path, navigate }}>{children}</RouterContext.Provider>;
+  return (
+    <RouterContext.Provider value={{ path, pathname: path, navigate }}>
+      {children}
+    </RouterContext.Provider>
+  );
 }
 
 export function useRouter(): RouterValue {

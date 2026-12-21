@@ -1,4 +1,4 @@
-import { Seo } from '@/components/Seo';
+import Seo from '@/components/Seo';
 import { Section, ComingSoonBadge, AvailableBadge, InlineLink } from '@/components/ui';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { FEATURES, getFeature } from '@/data/features';
