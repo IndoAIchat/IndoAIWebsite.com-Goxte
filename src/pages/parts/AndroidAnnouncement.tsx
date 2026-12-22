@@ -4,7 +4,7 @@ import { Link } from '@/lib/router';
 export function AndroidAnnouncement() {
   return (
     <section className="px-6 max-w-4xl mx-auto pb-20">
-      <div className="rounded-2xl border border-blue-500/20 bg-gradient-to-r from-blue-900/20 via-slate-900/40 to-indigo-900/20 dark:from-blue-900/20 dark:via-slate-900/40 dark:to-indigo-900/20 from-blue-100 via-slate-100 to-indigo-100 p-8 backdrop-blur-xl">
+      <div className="rounded-2xl border border-blue-500/20 bg-gradient-to-r from-blue-100 via-slate-100 to-indigo-100 dark:from-blue-900/20 dark:via-slate-900/40 dark:to-indigo-900/20 p-8 backdrop-blur-xl">
         <div className="flex items-start gap-4">
           <div className="p-3.5 rounded-xl border border-blue-500/20 bg-blue-500/10 text-blue-600 dark:text-blue-400 shrink-0">
             <Smartphone className="w-7 h-7" />

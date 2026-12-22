@@ -15,6 +15,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { Link } from '@/lib/router';
 import { SITE_DESCRIPTION } from '@/config/site';
 import { AVAILABLE_FEATURES, COMING_SOON_FEATURES } from '@/data/features';
@@ -75,7 +76,7 @@ const ORGANIZATION_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'GoxNepAI',
-  url: 'https://goxnepai.netlify.app/',
+  url: canonicalFor('/'),
   description: SITE_DESCRIPTION,
 };
 
@@ -92,7 +93,7 @@ export function HomePage() {
             '@context': 'https://schema.org',
             '@type': 'WebSite',
             name: 'GoxNepAI',
-            url: 'https://goxnepai.netlify.app/',
+            url: canonicalFor('/'),
           },
         ]}
       />

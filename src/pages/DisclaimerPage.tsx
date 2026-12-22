@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 
 export function DisclaimerPage() {
@@ -12,7 +13,7 @@ export function DisclaimerPage() {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
           name: 'GoxNepAI Disclaimer',
-          url: 'https://goxnepai.netlify.app/disclaimer',
+          url: canonicalFor('/disclaimer'),
         }}
       />
       <PageHero

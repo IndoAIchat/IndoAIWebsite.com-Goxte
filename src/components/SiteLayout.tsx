@@ -5,7 +5,7 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-white text-slate-900 dark:bg-[#07090e] dark:text-white font-sans antialiased selection:bg-blue-500 selection:text-white transition-colors duration-300">
+    <div className="min-h-screen bg-white text-slate-900 dark:bg-[#07090e] dark:text-white font-sans antialiased selection:bg-blue-500 selection:text-white transition-colors duration-300 overflow-x-hidden">
       <ScrollToTop />
       <div className="relative">
         <BackgroundGlow />

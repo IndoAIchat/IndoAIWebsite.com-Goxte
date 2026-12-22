@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 import { User, Bot, Lightbulb, Compass, Hammer } from 'lucide-react';
 
@@ -13,7 +14,7 @@ export function CreatorStoryPage() {
           '@context': 'https://schema.org',
           '@type': 'AboutPage',
           name: 'GoxNepAI Creator Story',
-          url: 'https://goxnepai.netlify.app/creator-story',
+          url: canonicalFor('/creator-story'),
         }}
       />
       <PageHero

@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, CardGrid, Card, InlineLink, ComingSoonBadge } from '@/components/ui';
 import { FEATURES } from '@/data/features';
 
@@ -16,7 +17,7 @@ export function FeaturesIndexPage() {
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
           name: 'GoxNepAI Features',
-          url: 'https://goxnepai.netlify.app/features',
+          url: canonicalFor('/features'),
         }}
       />
       <PageHero

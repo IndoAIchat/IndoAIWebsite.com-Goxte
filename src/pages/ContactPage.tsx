@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Send, CheckCircle2, AlertCircle } from 'lucide-react';
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 
@@ -56,7 +57,7 @@ export function ContactPage() {
           '@context': 'https://schema.org',
           '@type': 'ContactPage',
           name: 'Contact GoxNepAI',
-          url: 'https://goxnepai.netlify.app/contact',
+          url: canonicalFor('/contact'),
         }}
       />
       <PageHero

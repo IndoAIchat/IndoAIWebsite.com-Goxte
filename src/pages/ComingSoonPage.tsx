@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, CardGrid, Card, InlineLink } from '@/components/ui';
 import { COMING_SOON_FEATURES } from '@/data/features';
 import { Smartphone, Globe } from 'lucide-react';
@@ -14,7 +15,7 @@ export function ComingSoonPage() {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
           name: 'GoxNepAI — Coming Soon',
-          url: 'https://goxnepai.netlify.app/coming-soon',
+          url: canonicalFor('/coming-soon'),
         }}
       />
       <PageHero

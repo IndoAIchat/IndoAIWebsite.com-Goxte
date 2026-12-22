@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Zap, Menu, X, Sun, Moon } from 'lucide-react';
 import { Link, useRouter } from '@/lib/router';
 import { useTheme } from '@/theme';
@@ -32,6 +32,13 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const { pathname } = useRouter();
   const { theme, toggleTheme } = useTheme();
+
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [menuOpen]);
 
   const isActive = (to: string) =>
     to === '/' ? pathname === '/' : pathname.startsWith(to);
@@ -93,7 +100,7 @@ export function Header() {
 
       {/* Full-screen overlay menu (mobile / tablet) */}
       <div
-        className={`fixed inset-0 z-50 bg-white/95 dark:bg-[#07090e]/95 backdrop-blur-2xl flex flex-col justify-between p-8 transition-all duration-300 ease-in-out ${
+        className={`fixed inset-0 z-50 bg-white/95 dark:bg-[#07090e]/95 backdrop-blur-2xl flex flex-col justify-between p-6 sm:p-8 transition-all duration-300 ease-in-out overflow-y-auto ${
           menuOpen ? 'opacity-100 pointer-events-auto scale-100' : 'opacity-0 pointer-events-none scale-95'
         }`}
         role="dialog"

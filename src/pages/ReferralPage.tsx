@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 
 export function ReferralPage() {
@@ -12,7 +13,7 @@ export function ReferralPage() {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
           name: 'GoxNepAI Referral Program',
-          url: 'https://goxnepai.netlify.app/referral',
+          url: canonicalFor('/referral'),
         }}
       />
       <PageHero

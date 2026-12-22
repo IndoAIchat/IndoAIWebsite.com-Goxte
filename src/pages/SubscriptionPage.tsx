@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, InlineLink } from '@/components/ui';
 
 export function SubscriptionPage() {
@@ -12,7 +13,7 @@ export function SubscriptionPage() {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
           name: 'GoxNepAI Subscription Information',
-          url: 'https://goxnepai.netlify.app/subscription',
+          url: canonicalFor('/subscription'),
         }}
       />
       <PageHero

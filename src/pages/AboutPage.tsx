@@ -1,4 +1,5 @@
 import Seo from '@/components/Seo';
+import { canonicalFor } from '@/config/site';
 import { PageHero, Section, CardGrid, Card, InlineLink } from '@/components/ui';
 import { AVAILABLE_FEATURES } from '@/data/features';
 import { CheckCircle2 } from 'lucide-react';
@@ -14,7 +15,7 @@ export function AboutPage() {
           '@context': 'https://schema.org',
           '@type': 'AboutPage',
           name: 'About GoxNepAI',
-          url: 'https://goxnepai.netlify.app/about',
+          url: canonicalFor('/about'),
         }}
       />
       <PageHero
